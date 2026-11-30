@@ -1,47 +1,139 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f3f7f7"><meta name="description" content="LAB 04: Evolution des Lebens interaktiv verstehen – Selektion, Drift, Artbildung, Stammbäume, LUCA, Übergänge und Evolutionsbelege.">
-<title>Evolution des Lebens — Learning Lab 04</title>
-<link rel="stylesheet" href="modern-objectivity.css"><link rel="stylesheet" href="evolution.css"></head>
-<body><a class="ev-skip" href="#main">Zum Inhalt springen</a>
-<header class="ev-header"><div class="ev-wrap ev-header-inner"><a class="ev-brand" href="index.html"><span aria-hidden="true">◈</span><span><strong>EVOLUTION DES LEBENS</strong><small>LEARNING LAB / 04</small></span></a>
-<nav class="ev-nav" aria-label="Labornavigation"><a href="index.html" aria-current="page">Übersicht</a><a href="01_populationen.html">01 Populationen</a><a href="02_artbildung.html">02 Artbildung</a><a href="03_stammbaeume.html">03 Stammbäume</a><a href="04_baum_des_lebens.html">04 Baum des Lebens</a><a href="05_uebergaenge.html">05 Übergänge</a><a href="06_evidenz.html">06 Evidenz</a><a class="ev-home" href="https://philippklinz.github.io/learning-labs/">Alle Labore ↗</a></nav>
-</div></header>
-<main id="main"><div class="ev-wrap">
-<section class="ev-hero"><div><span class="ev-eye">LAB 04 / EVOLUTION DES LEBENS</span><h1>Evolution hat<br><em>keinen Plan.</em></h1>
-<p>Wie entstehen Vielfalt, Anpassung und gemeinsame Abstammung? In diesem Labor kannst du selbst beobachten, wie Variation, Vererbung, Selektion und Zufall Populationen verändern – und wie wir die Geschichte des Lebens rekonstruieren.</p>
-<div class="ev-tags"><span>6 INTERAKTIVE UNTERLABORE</span><span>SELEKTION &amp; DRIFT</span><span>STAMMBÄUME</span><span>ZEIT &amp; EVIDENZ</span></div>
-<div class="ev-actions"><a class="ev-action primary" href="01_populationen.html">Erstes Experiment starten →</a><a class="ev-action" href="#unterlabore">Unterlabore entdecken</a></div></div>
-<figure class="ev-hero-graphic"><svg viewBox="0 0 570 390" aria-hidden="true" fill="none">
-<rect width="570" height="390" fill="#102832"/>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="Sechs interaktive Lernlabore zu Populationen, Selektion, Drift, Genfluss, Stammbäumen, LUCA, biologischen Übergängen und Evolutionsbelegen."><title>Evolution des Lebens — Learning Lab 04</title><link rel="alternate" hreflang="de" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/evolution-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
+</head>
+<body class="ao-overview"><a class="ao-skip" href="#main">Zum Inhalt springen</a><header class="ao-header" data-theme="dark">
+  <div class="ao-wrap ao-header-inner">
+    <a class="ao-brand" href="index.html" aria-label="Evolution des Lebens – Übersicht">
+      <svg class="ao-brand-mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <path d="M4 30v10h10M30 4h10v10" opacity=".45"/>
+  <path d="M22 37V26L12 18 7 8M12 18l5-10M22 26l10-8 5-10M32 18l-5-10" stroke="#43d1c7" stroke-width="2"/>
+  <g fill="#0b1d23"><circle cx="22" cy="37" r="3"/><circle cx="22" cy="26" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="32" cy="18" r="2.5"/><circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><circle cx="27" cy="8" r="3"/><circle cx="37" cy="8" r="3"/></g>
+</svg>
+      <strong class="ao-brand-name">EVO<wbr>LUTION</strong>
+    </a>
+    <div class="ao-header-tools">
+      <details class="ao-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen · </span>Deutsch<span class="ao-chevron" aria-hidden="true"></span></summary>
+        <nav class="ao-language-options" aria-label="Sprache wählen"><a lang="de" hreflang="de" href="index.html" aria-current="page">Deutsch</a>
+<a lang="en" hreflang="en" href="en.html">English</a></nav>
+      </details>
+      <button type="button" class="mo-btn ao-theme-toggle" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ao-hero-band" data-theme="dark" aria-labelledby="lab04-title">
+  <div class="ao-wrap ao-hero">
+    <div class="ao-hero-copy">
+      <p class="ao-eye">LAB 04 / EVOLUTION DES LEBENS</p>
+      <h1 id="lab04-title">Evolution hat<br><em>keinen Plan.</em></h1>
+      <p class="ao-lead">Wie entstehen Vielfalt und Anpassung? Und wie lässt sich gemeinsame Abstammung erkennen? Beobachte, wie Vererbung, Selektion und Zufall Populationen verändern.</p>
+      <p class="ao-hero-intro">Sechs interaktive Unterlabore verbinden vereinfachte Populationsmodelle, Stammbäume und Forschungsbeispiele. Verändere Bedingungen, vergleiche Ergebnisse und prüfe Schlussfolgerungen.</p>
+      <div class="ao-actions"><a class="ao-action primary" href="#unterlabore">Unterlabore entdecken <span aria-hidden="true">↓</span></a><a class="ao-action" href="01_populationen.html" hreflang="de">Populationen erkunden <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ao-hero-graphic">
+      <div class="ao-figure-label"><span>FIG. 04 / VERZWEIGTES LEBEN</span><span aria-hidden="true">+</span></div>
+<svg viewBox="0 0 570 390" aria-hidden="true" fill="none">
+
 <defs><pattern id="hero-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#9ebbb5" stroke-opacity=".10" fill="none"/></pattern></defs>
 <rect width="570" height="390" fill="url(#hero-grid)"/>
 <path d="M284 341V262L180 192 121 104M180 192L248 116M284 262l116-81 67-89M400 181L334 99" stroke="#8bd8c5" stroke-width="6" stroke-linecap="round"/>
-<path d="M284 341l-50-62M180 192l-81 13M400 181l65 51" stroke="#b7a184" stroke-width="3" stroke-dasharray="6 9"/>
+
 <g fill="#1c5559" stroke="#a0dfd0" stroke-width="4"><circle cx="284" cy="341" r="18"/><circle cx="284" cy="262" r="13"/><circle cx="180" cy="192" r="13"/><circle cx="400" cy="181" r="13"/><circle cx="121" cy="104" r="17"/><circle cx="248" cy="116" r="17"/><circle cx="467" cy="92" r="17"/><circle cx="334" cy="99" r="17"/></g>
 <g fill="#e5b58c"><circle cx="121" cy="104" r="7"/><circle cx="248" cy="116" r="7"/><circle cx="467" cy="92" r="7"/><circle cx="334" cy="99" r="7"/></g>
-<g fill="#a9cec6" font-family="monospace" font-size="11"><text x="36" y="38">FIG. 004 / BRANCHING LIFE</text><text x="282" y="374" text-anchor="middle">GEMEINSAME ABSTAMMUNG</text><text x="440" y="38">NOT TO SCALE</text></g>
-</svg><figcaption>SCHEMATISCHE VERZWEIGUNG · KEINE TELEOLOGISCHE ENTWICKLUNGSLEITER</figcaption></figure></section></div>
-<section class="ev-section alt" id="unterlabore"><div class="ev-wrap"><div class="ev-section-heading"><div><span class="ev-eye">01 / UNTERLABORE</span><h2>Sechs Wege, Evolution zu verstehen.</h2></div><p>Von zufälligen Frequenzänderungen im Kleinen bis zu Verwandtschaftsbelegen über Milliarden Jahre. Jedes Modul funktioniert unabhängig.</p></div>
-<div class="ev-card-grid"><article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M30 77L66 47 101 84 133 36 170 52 209 24 239 37" stroke="#78dcc1" stroke-width="4" fill="none"/><path d="M30 97h209M30 18v79" stroke="#7cb0ad" stroke-width="1.5"/><g fill="#78dcc1"><circle cx="66" cy="47" r="4"/><circle cx="133" cy="36" r="4"/><circle cx="209" cy="24" r="4"/></g></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 01 / MODELLPOPULATION</span><h3>Variation, Selektion & Drift</h3><p>Wie verändert sich eine Population, wenn Fitnessunterschiede und Zufall gleichzeitig wirken? Allelfrequenzen über 100 Generationen simulieren.</p></div><div class="ev-card-foot"><a href="01_populationen.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article>
-<article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M25 57q38-15 67 0t55 0" stroke="#72d7c0" stroke-width="4" fill="none"/><path d="M160 56q41-17 75 0" stroke="#deb285" stroke-width="4" fill="none"/><path d="M100 56h55m-12-9 12 9-12 9" stroke="#d0e1d3" stroke-width="2" fill="none"/><circle cx="62" cy="57" r="26" stroke="#70c2b0" stroke-width="2"/><circle cx="201" cy="57" r="26" stroke="#daa77e" stroke-width="2"/></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 02 / ZWEI HABITATE</span><h3>Genfluss & Artbildung</h3><p>Zwei Populationen in verschiedenen Lebensräumen: Migration, lokale Selektion und Zufall verändern ihre genetischen Unterschiede.</p></div><div class="ev-card-foot"><a href="02_artbildung.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article>
-<article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M129 94V57M129 57L70 24M129 57L196 24M70 24H44M70 24H89M196 24h-22m22 0h23" stroke="#a3d6c5" stroke-width="4" fill="none"/><g fill="#e7be99"><circle cx="44" cy="24" r="7"/><circle cx="89" cy="24" r="7"/><circle cx="174" cy="24" r="7"/><circle cx="219" cy="24" r="7"/></g></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 03 / ABSTAMMUNG</span><h3>Stammbäume & Homologie</h3><p>Erkenne, warum ähnliche Körperformen täuschen können. Drei Stammbäume mit einer Merkmalsmatrix vergleichen.</p></div><div class="ev-card-foot"><a href="03_stammbaeume.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article>
-<article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M56 86L117 38 203 21M117 38l90 69" stroke="#79d8c3" stroke-width="4" fill="none"/><path d="M203 21Q243 63 207 107" stroke="#d9ac83" stroke-width="3" stroke-dasharray="5 5" fill="none"/><g fill="#7ad0bd"><circle cx="56" cy="86" r="10"/><circle cx="117" cy="38" r="7"/><circle cx="203" cy="21" r="10"/><circle cx="207" cy="107" r="10"/></g></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 04 / GEMEINSAME WURZELN</span><h3>LUCA & Baum des Lebens</h3><p>Die gemeinsame Abstammung zellulären Lebens, Archaeen, Bakterien, Eukaryoten und laterale Genbeziehungen.</p></div><div class="ev-card-foot"><a href="04_baum_des_lebens.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article>
-<article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M27 85H236" stroke="#8eb9ad" stroke-width="2"/><path d="M63 20v66m57-44v44m58-22v22m34-7v7" stroke="#86d9c5" stroke-width="3"/><g fill="#dcb38b"><circle cx="63" cy="20" r="9"/><circle cx="120" cy="42" r="9"/><circle cx="178" cy="64" r="9"/><circle cx="212" cy="79" r="8"/></g></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 05 / ERDGESCHICHTE</span><h3>Große Übergänge</h3><p>Sauerstoffanreicherung, komplexe Zellen, Vielzelligkeit und Landbesiedlung in der Erdgeschichte einordnen.</p></div><div class="ev-card-foot"><a href="05_uebergaenge.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article>
-<article class="ev-card"><div class="ev-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><rect x="32" y="21" width="196" height="77" rx="4" fill="none" stroke="#91cfc0" stroke-width="2"/><path d="M48 38h94M48 55h115M48 73h74" stroke="#a1caba" stroke-width="3"/><circle cx="199" cy="70" r="16" fill="#2b746f" stroke="#addcca" stroke-width="2"/><path d="M191 70l6 6 11-13" stroke="#e4d9ac" stroke-width="3" fill="none"/></svg></div><div class="ev-card-body"><span class="ev-eye">UNTERLABOR 06 / EVIDENZLABOR</span><h3>Wie beweisen wir Evolution?</h3><p>Sechs Forschungsbeispiele: Entscheide, welche Schlussfolgerung ein Experiment oder ein Fossil tatsächlich stützt.</p></div><div class="ev-card-foot"><a href="06_evidenz.html">Unterlabor öffnen ↗</a><span class="ev-tag">INTERAKTIV</span></div></article></div></div></section>
-<section class="ev-section"><div class="ev-wrap"><div class="ev-section-heading"><div><span class="ev-eye">02 / WISSENSCHAFTLICHE GRUNDLAGEN</span><h2>Welche Fragen stellen wir?</h2></div></div>
-<div class="ev-plain-grid">
-<div class="ev-plain"><span class="ev-eye">01 / MECHANISMUS</span><strong>Was verändert Häufigkeiten?</strong><p>Mutation erzeugt neue erbliche Varianten; Selektion und Drift ändern ihre Verteilung. Migration kann Varianten zwischen Populationen übertragen.</p></div>
-<div class="ev-plain"><span class="ev-eye">02 / ABSTAMMUNG</span><strong>Was sagt der Stammbaum aus?</strong><p>Stammbäume sind aus Merkmalen und Genen erschlossene Modelle. Ähnliche Körperformen können unabhängig entstanden sein.</p></div>
-<div class="ev-plain"><span class="ev-eye">03 / GESCHICHTE</span><strong>Welche Spuren bleiben?</strong><p>Fossilien, Genomdaten, Geochemie und direkte Beobachtung ergänzen einander. LUCA war nicht notwendigerweise das erste Leben.</p></div>
-</div>
-<div class="ev-info warning" style="margin-top:25px"><strong>Was die Experimente nicht sind</strong><p>Unsere Populationsmodelle verwenden bewusst vereinfachte Allelfrequenzen und zufällige Stichproben, keine realen Ökosystemdaten. Ein Stammbaum-Experiment mit drei Übungsmerkmalen ist keine wissenschaftliche phylogenomische Analyse. Evolution ist kein zielgerichtetes Fortschrittsprogramm.</p></div>
-<div class="ev-scientific"><strong>Grundlagen:</strong> <a href="https://evolution.berkeley.edu/evolution-101/">UC Berkeley · Evolution 101</a> · <a href="https://www.nhm.ac.uk/discover/convergent-evolution.html">Natural History Museum · Konvergenz</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11071111/">Major Biological Innovations (2024)</a>. Jedes Unterlabor enthält eigene fachliche Quellen und Modellgrenzen.</div>
-</div></section>
-<section class="ev-section alt"><div class="ev-wrap"><div class="ev-section-heading"><div><span class="ev-eye">03 / WISSENSREISE</span><h2>Aus der Chemie, durch die Zeit.</h2></div><p>Die Links sind Lernempfehlungen, keine technischen Abhängigkeiten.</p></div>
-<div class="ev-plain-grid"><div class="ev-plain"><span class="ev-eye">LAB 02 / VORHER</span><strong>Abiogenese</strong><p>Wie könnten aus unbelebter Chemie erste vererbbare Systeme hervorgegangen sein?</p><a href="https://philippklinz.github.io/lab-abiogenesis/">Abiogenese öffnen ↗</a></div>
-<div class="ev-plain"><span class="ev-eye">LAB 03 / VERTIEFUNG</span><strong>DNA und RNA</strong><p>Wie speichern, kopieren und übersetzen heutige Zellen Information?</p><a href="https://philippklinz.github.io/lab-molecular-biology/">Molekularbiologie öffnen ↗</a></div>
-<div class="ev-plain"><span class="ev-eye">LAB 05 / DANACH</span><strong>Entstehung des Menschen</strong><p>Wie lässt sich die Abstammungsgeschichte von Menschen und ihren Verwandten untersuchen?</p><a href="https://philippklinz.github.io/lab-human-origins/">LAB 05 öffnen ↗</a></div></div>
-</div></section></main>
-<footer class="ev-footer"><div class="ev-wrap ev-footer-inner"><span>LEARNING LAB 04 · EVOLUTION DES LEBENS<br>STATIC BY DESIGN · OPEN ACCESS · NO ACCOUNTS · NO TRACKING</span><span><a href="https://philippklinz.github.io/modern-objectivity-style/">Modern Objectivity ↗</a> · <a href="https://github.com/philippklinz/lab-evolution">GitHub ↗</a> · <a href="LICENSE">GPL v2.0</a></span></div></footer>
-</body></html>
+<g fill="#a9cec6" font-family="monospace" font-size="11"><text x="282" y="374" text-anchor="middle">GEMEINSAME ABSTAMMUNG</text></g>
+<path d="M26 40V26h14M530 26h14v14M26 350v14h14M530 364h14v-14" stroke="#8bb8ad" opacity=".6"/></svg>
+      <figcaption>Schematische Verzweigung gemeinsamer Abstammung.<br>Kein konkreter Artstammbaum, keine Zeit- oder Fortschrittsskala.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ao-section alt" id="unterlabore" aria-labelledby="labs-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">01 / SELBST ERKUNDEN</p><h2 id="labs-title">Sechs Wege, Evolution zu verstehen<span class="ao-period">.</span></h2></div><p>Von Veränderungen in Modellpopulationen bis zu den Spuren der Lebensgeschichte. Jedes Unterlabor lässt sich unabhängig erkunden.</p></div>
+    <div class="ao-catalog-bar"><span>SECHS INTERAKTIVE UNTERLABORE</span><a href="#grundlagen">Mechanismen, Abstammung und Belege <span aria-hidden="true">↓</span></a></div>
+
+    <div class="ao-card-grid">
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 01</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M30 77L66 47 101 84 133 36 170 52 209 24 239 37" stroke="currentColor" stroke-width="4" fill="none"/><path d="M30 97h209M30 18v79" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="66" cy="47" r="4"/><circle cx="133" cy="36" r="4"/><circle cx="209" cy="24" r="4"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">MODELLPOPULATION</p><h3>Variation, Selektion &amp; Drift</h3><p>Verändere Populationsgröße, Selektion und Mutation. Beobachte, wie sich die Häufigkeit einer Genvariante im Modell über 100 Generationen verändert.</p></div>
+  <div class="ao-card-foot"><a href="01_populationen.html" hreflang="de" aria-label="Variation, Selektion &amp; Drift öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/01_populationen.html" aria-label="Quellcode: Variation, Selektion &amp; Drift">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 02</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M25 57q38-15 67 0t55 0" stroke="currentColor" stroke-width="4" fill="none"/><path d="M160 56q41-17 75 0" stroke="currentColor" stroke-width="4" fill="none"/><path d="M100 56h55m-12-9 12 9-12 9" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="62" cy="57" r="26" stroke="currentColor" stroke-width="2"/><circle cx="201" cy="57" r="26" stroke="currentColor" stroke-width="2"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">ZWEI HABITATE</p><h3>Genfluss &amp; Artbildung</h3><p>Vergleiche zwei Populationen mit Migration, lokaler Selektion und Zufall. Das Modell zeigt genetische Unterschiede, keine vollständige Artentstehung.</p></div>
+  <div class="ao-card-foot"><a href="02_artbildung.html" hreflang="de" aria-label="Genfluss &amp; Artbildung öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/02_artbildung.html" aria-label="Quellcode: Genfluss &amp; Artbildung">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 03</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M129 94V57M129 57L70 24M129 57L196 24M70 24H44M70 24H89M196 24h-22m22 0h23" stroke="currentColor" stroke-width="4" fill="none"/><g fill="currentColor"><circle cx="44" cy="24" r="7"/><circle cx="89" cy="24" r="7"/><circle cx="174" cy="24" r="7"/><circle cx="219" cy="24" r="7"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">ABSTAMMUNG &amp; MERKMALE</p><h3>Stammbäume &amp; Homologie</h3><p>Vergleiche drei Stammbäume anhand einer vereinfachten Merkmalsmatrix. Unterscheide gemeinsame Abstammung von unabhängig entstandener Ähnlichkeit.</p></div>
+  <div class="ao-card-foot"><a href="03_stammbaeume.html" hreflang="de" aria-label="Stammbäume &amp; Homologie öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/03_stammbaeume.html" aria-label="Quellcode: Stammbäume &amp; Homologie">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 04</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 124" aria-hidden="true" fill="none"><path d="M56 86L117 38 203 21M117 38l90 69" stroke="currentColor" stroke-width="4" fill="none"/><path d="M203 21Q243 63 207 107" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5" fill="none"/><g fill="currentColor"><circle cx="56" cy="86" r="10"/><circle cx="117" cy="38" r="7"/><circle cx="203" cy="21" r="10"/><circle cx="207" cy="107" r="10"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">GEMEINSAME WURZELN</p><h3>LUCA &amp; Baum des Lebens</h3><p>Wähle Knoten im konzeptuellen Baum des Lebens aus und blende Genübertragung und Symbiosebeziehungen ein. LUCA ist nicht mit dem ersten Leben gleichzusetzen.</p></div>
+  <div class="ao-card-foot"><a href="04_baum_des_lebens.html" hreflang="de" aria-label="LUCA &amp; Baum des Lebens öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/04_baum_des_lebens.html" aria-label="Quellcode: LUCA &amp; Baum des Lebens">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 05</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M27 85H236" stroke="currentColor" stroke-width="2"/><path d="M63 20v66m57-44v44m58-22v22m34-7v7" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><circle cx="63" cy="20" r="9"/><circle cx="120" cy="42" r="9"/><circle cx="178" cy="64" r="9"/><circle cx="212" cy="79" r="8"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">ERDGESCHICHTE</p><h3>Große Übergänge</h3><p>Ordne fünf biologische Übergänge auf einer geologischen Zeitachse ein. Die Markierungen sind ungefähre Orientierungspunkte, keine exakten Anfänge.</p></div>
+  <div class="ao-card-foot"><a href="05_uebergaenge.html" hreflang="de" aria-label="Große Übergänge öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/05_uebergaenge.html" aria-label="Quellcode: Große Übergänge">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 06</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><rect x="32" y="21" width="196" height="77" fill="none" stroke="currentColor" stroke-width="2"/><path d="M48 38h94M48 55h115M48 73h74" stroke="currentColor" stroke-width="3"/><circle cx="199" cy="70" r="16" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><path d="M191 70l6 6 11-13" stroke="currentColor" stroke-width="3" fill="none"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">EVIDENZLABOR</p><h3>Wie belegen wir Evolution?</h3><p>Untersuche sechs Forschungsbeispiele. Entscheide, welche Schlussfolgerung ein Experiment oder Fossil tatsächlich stützt, und vergleiche deine Antwort mit der Erklärung.</p></div>
+  <div class="ao-card-foot"><a href="06_evidenz.html" hreflang="de" aria-label="Wie belegen wir Evolution? öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/06_evidenz.html" aria-label="Quellcode: Wie belegen wir Evolution?">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="ao-section ao-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">02 / WISSENSCHAFTLICHE GRUNDLAGEN</p><h2 id="context-title">Welche Fragen stellen wir<span class="ao-period">?</span></h2></div><p>Das Labor verbindet Modelle mit Beobachtungen. Jede Darstellung zeigt ausgewählte Zusammenhänge und benennt ihre Grenzen.</p></div>
+    <div class="ao-plain-grid">
+      <div class="ao-plain"><span class="ao-eye">MECHANISMUS</span><h3>Was verändert Häufigkeiten?</h3><p>Mutation erzeugt neue erbliche Varianten; Selektion und Drift ändern ihre Verteilung. Genfluss kann Varianten zwischen Populationen übertragen.</p></div>
+      <div class="ao-plain"><span class="ao-eye">ABSTAMMUNG</span><h3>Was sagt ein Stammbaum aus?</h3><p>Stammbäume sind aus Merkmalen und Genen erschlossene Modelle. Ähnliche Körperformen können unabhängig entstanden sein.</p></div>
+      <div class="ao-plain"><span class="ao-eye">EVIDENZ</span><h3>Welche Spuren bleiben?</h3><p>Vergleiche Fossilien, Genomdaten und direkte Beobachtungen. Untersuche an sechs Forschungsbeispielen, welche Schlussfolgerung ein Befund tatsächlich stützt.</p></div>
+    </div>
+    <p class="ao-model-note"><strong>Vereinfachte Modelle verstehen</strong> Die Populationsmodelle arbeiten mit Allelfrequenzen und Zufallsstichproben, nicht mit realen Ökosystemdaten. Drei Übungsmerkmale reichen nicht für einen wissenschaftlich abgesicherten Artstammbaum. LUCA bezeichnet nicht den Ursprung des Lebens.</p>
+    <p class="ao-scientific">Grundlagen: <a href="https://evolution.berkeley.edu/evolution-101/">UC Berkeley · Evolution 101</a> · <a href="https://www.nhm.ac.uk/discover/convergent-evolution.html">Natural History Museum · Konvergenz</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11071111/">Major Biological Innovations (2024)</a>. Jedes Unterlabor enthält eigene fachliche Quellen und Modellgrenzen.</p>
+  </div>
+</section>
+<section class="ao-section" aria-labelledby="more-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">03 / WISSENSREISE</p><h2 id="more-title">Aus der Chemie, durch die Zeit<span class="ao-period">.</span></h2></div><p>Die Verbindungen sind Lernempfehlungen. Sie legen keine feste Reihenfolge der Labore fest.</p></div>
+    <div class="ao-related">
+      <a href="https://philippklinz.github.io/lab-abiogenesis/" hreflang="de"><span class="ao-eye">LAB 02 / ABIOGENESE</span><strong>Wie könnte Leben entstanden sein?</strong><span>Erkunde präbiotische Chemie und mögliche frühe vererbbare Systeme.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="https://philippklinz.github.io/lab-molecular-biology/" hreflang="de"><span class="ao-eye">LAB 03 / DNA &amp; RNA</span><strong>Wie funktioniert Information?</strong><span>Untersuche DNA, RNA und die Weitergabe genetischer Information in heutigen Zellen.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="https://philippklinz.github.io/lab-human-origins/" hreflang="de"><span class="ao-eye">LAB 05 / ENTSTEHUNG DES MENSCHEN</span><strong>Wie erforschen wir unsere Abstammung?</strong><span>Entdecke Fossilien, genetische Spuren und die Geschichte von Menschen und ihren Verwandten.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main><footer class="ao-footer" data-theme="dark">
+  <div class="ao-wrap ao-footer-inner">
+    <p class="ao-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ao-footer-links" aria-label="Weiterführende Links">
+      <a href="https://philipp-klinz.net/learning-labs/">Alle Learning Labs <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-evolution">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

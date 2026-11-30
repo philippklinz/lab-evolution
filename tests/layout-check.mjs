@@ -4,7 +4,7 @@ import {readdirSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url)));
-const pages=readdirSync(root).filter(x=>x==='index.html'||/^\d{2}_[a-z_]+\.html$/.test(x));
+const pages=readdirSync(root).filter(x=>x==='index.html'||x==='en.html'||/^\d{2}_[a-z_]+\.html$/.test(x));
 const widths=[320,360,375,390,480,650,768,900,1024,1180,1440,1600];
 const browser=await chromium.launch({headless:true});
 let fail=[];
@@ -18,7 +18,7 @@ try{
    await page.setViewportSize({width,height:900});
    const s=await page.evaluate(()=>{
     const w=document.documentElement.clientWidth,sw=document.documentElement.scrollWidth;
-    const wrappers=[...document.querySelectorAll('.ev-wrap')].map(e=>{
+    const wrappers=[...document.querySelectorAll('.ev-wrap,.ao-wrap')].map(e=>{
       const c=getComputedStyle(e),r=e.getBoundingClientRect();
       return {left:parseFloat(c.paddingLeft),right:parseFloat(c.paddingRight),x:r.left,end:r.right};
     });

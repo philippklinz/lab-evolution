@@ -4,6 +4,8 @@
 
 **Stand:** sechs interaktive Unterlabore als V0.1-Lernmodelle. [GitHub Pages](https://philippklinz.github.io/lab-evolution/).
 
+Die Übersicht gibt es auf [Deutsch](index.html) und [Englisch](en.html), mit gemeinsamer Sprachwahl und Hell-/Dunkelmodus. Die sechs Unterlabore bleiben deutschsprachig; englische Links kennzeichnen das mit „DE“.
+
 ## Alle Unterlabore
 
 | Modul | Interaktive Frage | Experiment |
@@ -48,11 +50,18 @@ Die Quelle einer Aussage steht zusätzlich im jeweiligen Unterlabor. Eigene Diag
 ## Technik und Qualitätssicherung
 
 - **Standalone** GitHub Pages, statisches HTML/CSS/JavaScript, **kein Login, keine Telemetrie, kein Backend, kein Laufzeit-CDN**.
-- Lokal vendortes `modern-objectivity.css` (GPL-2.0-only; Quell-Blob `c6af71a8688b9001313d19a642e8f308fa463280`), laborspezifisches `evolution.css`.
+- Unterlabore: lokal vendortes `modern-objectivity.css` (GPL-2.0-only; Quell-Blob `c6af71a8688b9001313d19a642e8f308fa463280`) und laborspezifisches `evolution.css`.
+- Übersicht: separat gepinntes aktuelles Modern-Objectivity-Starter-Kit unter `vendor/modern-objectivity-overview/`, Stand `18a78bc5509bf8407600e87c19b5825fbc6cbf63`, lokale Liberation-Schriften sowie `overview.css`, `overview.js` und `overview-theme.js`. Herkunft und Lizenzen: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - `evolution-labs.js`: Modelle 01–03; `evolution-later.js`: Module 04–06.
-- **Browser-QA**: `tests/layout-check.mjs` prüft alle sieben HTML-Seiten mit zwölf Viewports zwischen 320 und 1600 px. `tests/interactions-check.mjs` prüft Kernfunktionen und Grenzwerte aller sechs Module. GitHub-Workflow: [Evolution laboratory browser checks](https://github.com/philippklinz/lab-evolution/actions/workflows/lab-04-checks.yml).
-- Beide Testdateien verwenden Playwright **nur im CI**, kein Paket benötigt für Besucher. Tests ersetzen keine tiefergehende wissenschaftliche Begutachtung.
+- **Browser-QA**: `tests/layout-check.mjs` prüft alle acht HTML-Seiten mit zwölf Viewports zwischen 320 und 1600 px. `tests/interactions-check.mjs` prüft Kernfunktionen und Grenzwerte aller sechs Module. `tests/overview-layout.mjs` und `tests/overview-presentation.mjs` prüfen zusätzlich beide Sprachen, Hell-/Dunkelmodus, lokale Schriften, Sprachwechsel, Tastaturbedienung und die Übersicht ohne JavaScript. GitHub-Workflow: [Evolution laboratory browser checks](https://github.com/philippklinz/lab-evolution/actions/workflows/lab-04-checks.yml).
+- Die Browserprüfungen verwenden Playwright 1.56.1 ausschließlich als Testwerkzeug; kein Paket wird für Besucher benötigt. Der Workflow stellt mit `tests/render-overview-previews.mjs` erzeugte Screenshots als Review-Artefakt bereit. Tests ersetzen keine tiefergehende wissenschaftliche Begutachtung.
 - Eigene Inhalte und Quellcode unter [GPL v2.0 only](LICENSE), wissenschaftliche Publikationen sind nur verlinkt.
+
+### Übersicht bearbeiten
+
+Gemeinsames Markup steht in `templates/overview.html`, Texte in `locales/de.json` und `locales/en.json`. Nach Änderungen `node tools/render-overview.mjs` ausführen und die generierten Seiten einchecken. Das Werkzeug erzeugt auch das Favicon aus `assets/evolution-mark.svg`. Mit `node tools/render-overview.mjs --check` lässt sich der Stand prüfen. Die veröffentlichten Seiten benötigen weder Node noch einen Build.
+
+Die Sprachlinks funktionieren ohne JavaScript. Mit JavaScript bleiben aktueller Abschnitt und explizit gewählter Darstellungsmodus beim Sprachwechsel erhalten, über einen URL-Parameter und ohne Browserspeicher. Die sechs Unterlabore verwenden weiterhin ihre bisherigen Dateien und Modelle.
 
 ## Weitere Entwicklung
 

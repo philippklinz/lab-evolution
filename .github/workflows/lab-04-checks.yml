@@ -6,6 +6,11 @@ on:
       - '*.html'
       - '*.css'
       - '*.js'
+      - 'assets/**'
+      - 'locales/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'vendor/modern-objectivity-overview/**'
       - 'tests/**'
       - '.github/workflows/lab-04-checks.yml'
   pull_request:
@@ -13,6 +18,11 @@ on:
       - '*.html'
       - '*.css'
       - '*.js'
+      - 'assets/**'
+      - 'locales/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'vendor/modern-objectivity-overview/**'
       - 'tests/**'
       - '.github/workflows/lab-04-checks.yml'
   workflow_dispatch:
@@ -30,6 +40,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check published overview editions
+        run: node tools/render-overview.mjs --check
       - name: Install test-only browser
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1
@@ -38,3 +50,17 @@ jobs:
         run: node tests/layout-check.mjs
       - name: Verify six learning experiments
         run: node tests/interactions-check.mjs
+      - name: Test overview languages, appearance and keyboard controls
+        run: |
+          node tests/overview-layout.mjs
+          node tests/overview-presentation.mjs
+      - name: Render overview review screenshots
+        if: always()
+        run: node tests/render-overview-previews.mjs
+      - name: Save overview review screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evolution-overview-review
+          path: test-output/*.png
+          retention-days: 14
