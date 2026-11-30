@@ -132,6 +132,7 @@ details[open] > summary > .ao-chevron { transform:translateY(2px) rotate(225deg)
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 
 /* Three existing onward links share the same related-lab component. */
-.ao-model-note { margin:28px 0 0; padding:16px 20px; border-left:2px solid var(--mo-accent); background:var(--mo-surface); color:var(--mo-muted); font-size:15px; }
+.ao-related a { grid-template-rows:auto 1fr auto; }
+.ao-model-note { max-width:none; margin:28px 0 0; padding:16px 20px; border-left:2px solid var(--mo-accent); background:var(--mo-surface); color:var(--mo-muted); font-size:15px; }
 .ao-model-note strong { display:block; margin-bottom:4px; color:var(--mo-text-strong); }
 @media(max-width:900px) { .ao-related { grid-template-columns:minmax(0,1fr); } }
