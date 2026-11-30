@@ -26,6 +26,17 @@ Variation, Selektion, Drift, Vererbung, Artbildung, Stammbäume und Großereigni
 - 05: `05_uebergaenge.html` — five major biological transitions as approximate markers in Earth history and five comprehension questions.
 - 06: `06_evidenz.html` — six original research cases with interactive interpretation checks.
 
+### Bilingual overview
+
+- `index.html` (German) and `en.html` (English) use the Learning Labs overview pattern: original branching mark, native language menu, appearance toggle and six topic cards. The six experiment pages remain German; English links identify that explicitly.
+- Edit `templates/overview.html` and `locales/*.json`, then run `node tools/render-overview.mjs`. Commit both generated HTML editions and the favicon, generated from `assets/evolution-mark.svg`. This utility is editorial; the site runs as static HTML without a required build.
+- The overview uses `overview.css`, `overview.js` and `overview-theme.js`; `ao-*` components are independent of the existing `ev-*` experiment UI. Language links preserve the section and explicit theme query parameter without storage. Keep `#main` and `#unterlabore` working.
+- Its separate `vendor/modern-objectivity-overview/` kit is pinned to Modern Objectivity `18a78bc5509bf8407600e87c19b5825fbc6cbf63`, `starter/`. Keep this CSS unmodified. Liberation Sans, Serif and Mono binaries are unchanged, with CSS registrations reduced to Latin and Latin Extended for DE/EN. Preserve the OFL notices and `PROVENANCE.json`.
+- Header reference: Learning Labs `561fa6acb0b1d154a1f6acd54b314dbb7a405107`; overview reference: Abiogenesis `926d3e97118791d96196dd6465a4809bd68c440e`. Maintain square corners, 44px actions, page gutters and a usable single-row header at 320 px. The brand may wrap at EVO/LUTION.
+- Keep all six experiment HTML files, `evolution.css`, `evolution-labs.js` and `evolution-later.js` unchanged during an overview-only update. Their numerical and scientific contracts below remain binding.
+- In addition to the existing full-lab checks, run `node tools/render-overview.mjs --check`, `node tests/overview-layout.mjs` and `node tests/overview-presentation.mjs`. Review screenshots from `tests/render-overview-previews.mjs`; the existing workflow runs all checks and uploads review images.
+- The hero is a symbolic branching motif, not an empirical species tree, dated reconstruction or ladder of progress. Card descriptions must match the actual models, especially the limits on speciation and toy phylogenies.
+
 ## Scientific responsibility
 
 Evolution ist kein lineares Fortschrittsnarrativ; LUCA ist nicht mit dem ersten Leben gleichzusetzen. Stammbäume sind evidenzbasierte Rekonstruktionen.
@@ -73,7 +84,7 @@ Modern Objectivity, as documented in the provisional Apperception Machinery Bran
 
 ## Modern Objectivity implementation
 
-Use the **locally vendored** `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). Preserve the vendor stylesheet as an exact copy; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
+The **six experiment pages** use the **locally vendored** `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). Preserve the vendor stylesheet as an exact copy; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
 
 ## Binding model contracts and automated QA
 
@@ -84,6 +95,6 @@ Use the **locally vendored** `modern-objectivity.css` (the v0.1 draft [practical
 - **Major transitions:** never claim one origin of multicellularity or an exact single date for eukaryogenesis, oxygenic photosynthesis, land plants or tetrapods. These are repeated or prolonged phenomena.
 - **Evidence:** each challenge has exactly one factually supported answer. Keep links to cited primary papers; no invented publications or absolute interpretations.
 - **Layout:** no horizontal-padding resets on `.ev-wrap`; section spacing uses vertical padding only. `grid-template-columns:minmax(0,...)`, `min-width:0`, responsive breakpoints. Never mask overflow globally.
-- **Automated tests:** `tests/layout-check.mjs` (all 7 pages at 12 viewport widths) and `tests/interactions-check.mjs` (all six models) run in `.github/workflows/lab-04-checks.yml`. If CI is red, do not claim completion.
+- **Automated tests:** `tests/layout-check.mjs` (all 8 pages, including both overview languages, at 12 viewport widths) and `tests/interactions-check.mjs` (all six models) run in `.github/workflows/lab-04-checks.yml`, alongside the overview checks above. If CI is red, do not claim completion.
 - Do not silently modify the vendored `modern-objectivity.css`, introduce tracking/network calls, or couple runtime to other Learning Lab repos.
 - Scientific citation URLs and their experimental implications must be checked before extending source-derived claims. Playwright checks implementation only, **not** scientific truth.

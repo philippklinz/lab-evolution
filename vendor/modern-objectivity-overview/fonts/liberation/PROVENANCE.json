@@ -1,0 +1,138 @@
+{
+  "repository": "https://github.com/philippklinz/LiberationFontsWeb",
+  "commit": "991e89ba225875d100b5bc4048626e8b6ac93927",
+  "copiedVia": "modern-objectivity-style/starter at 18a78bc5509bf8407600e87c19b5825fbc6cbf63",
+  "families": [
+    "LiberationSansWeb",
+    "LiberationSerifWeb",
+    "LiberationMonoWeb"
+  ],
+  "subsets": [
+    "latin",
+    "latin-ext"
+  ],
+  "fontFilesUnmodified": true,
+  "modifications": "CSS declarations reduced to Latin and Latin Extended for Sans, Serif and Mono. Font binaries and OFL notice are unmodified.",
+  "files": {
+    "AUTHORS": {
+      "bytes": 1336,
+      "sha256": "f561c79613c699ce272adb9478d995af82317f99c5ec6294a86a80c539c90ad0"
+    },
+    "LICENSE": {
+      "bytes": 4414,
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+    },
+    "LiberationFontsWeb.css": {
+      "bytes": 115,
+      "sha256": "a098362e0567874fecc5c1afd16fbf56442d3b31c85f3000258707e41489af9e"
+    },
+    "LiberationMonoWeb-Bold.latin-ext.woff2": {
+      "bytes": 29408,
+      "sha256": "a7628663d421840c982d07986a79d0dcba31f8598a55b29fd426792339e1f0f3"
+    },
+    "LiberationMonoWeb-Bold.latin.woff2": {
+      "bytes": 16500,
+      "sha256": "1f1291caa0985b5d2431fc0be81dc309e615369fdc22da8e4a3c3907a8f98f19"
+    },
+    "LiberationMonoWeb-BoldItalic.latin-ext.woff2": {
+      "bytes": 27360,
+      "sha256": "b2c152ad18593581e52cfead9b3b545a9d2988a99526a197a5c82a61880165b7"
+    },
+    "LiberationMonoWeb-BoldItalic.latin.woff2": {
+      "bytes": 15320,
+      "sha256": "8394e9f1263591757d3aedb028f4b028900954b0283ffa9344400a1bf2c2a9f6"
+    },
+    "LiberationMonoWeb-Italic.latin-ext.woff2": {
+      "bytes": 26872,
+      "sha256": "36b116f232d0598d1913dfaac9d19fc48c3966f89386c283d2ea1d996f1d3a68"
+    },
+    "LiberationMonoWeb-Italic.latin.woff2": {
+      "bytes": 15200,
+      "sha256": "48cd216cd67598926590c3ef5a8d3199dd71e6e4e2a1d91ff5bf9ed26054cc55"
+    },
+    "LiberationMonoWeb-Regular.latin-ext.woff2": {
+      "bytes": 30532,
+      "sha256": "b1c7d5e303ace48f2e290b62d254c5b65725f27815909d39194409f0c9172638"
+    },
+    "LiberationMonoWeb-Regular.latin.woff2": {
+      "bytes": 16472,
+      "sha256": "60a79cb47086e081559f8d5e8608021748f6f07127ddaa14cd85c46db5bd5086"
+    },
+    "LiberationMonoWeb.css": {
+      "bytes": 1854,
+      "sha256": "997d5ed2fde8b303050e6e7bebacf7a75878ec695af22ce864585178cca67b46"
+    },
+    "LiberationSansWeb-Bold.latin-ext.woff2": {
+      "bytes": 31740,
+      "sha256": "15271e7cd426aa2f99a590bffb1a65e21b660b875a40eb9e9d22a8a80276f449"
+    },
+    "LiberationSansWeb-Bold.latin.woff2": {
+      "bytes": 19272,
+      "sha256": "5842523ef30143aae4da34d174674aee354b7b43c061a6a7fb61e4daac20e47d"
+    },
+    "LiberationSansWeb-BoldItalic.latin-ext.woff2": {
+      "bytes": 31924,
+      "sha256": "755035226813dbc1179d5eec732dd8e4fca5b723d6b74e5070fda037bb212179"
+    },
+    "LiberationSansWeb-BoldItalic.latin.woff2": {
+      "bytes": 19260,
+      "sha256": "69a1a054445b3d2f7593bb668bcb4f035bb51bb42738836e726c72c062126864"
+    },
+    "LiberationSansWeb-Italic.latin-ext.woff2": {
+      "bytes": 32888,
+      "sha256": "6a9fcc7b753ca4ef16864d4bf1e2afbd096d2a05f5bf515dd026807e40e36bfd"
+    },
+    "LiberationSansWeb-Italic.latin.woff2": {
+      "bytes": 20264,
+      "sha256": "1b4fe99bd80515a79d1e3c9801d3e210b6c571278fd1344d26dcf1380b6cf633"
+    },
+    "LiberationSansWeb-Regular.latin-ext.woff2": {
+      "bytes": 32752,
+      "sha256": "b78398894a9417c9434be39ea4300020628a0aa184aa717a4c3b8e00358638d8"
+    },
+    "LiberationSansWeb-Regular.latin.woff2": {
+      "bytes": 19740,
+      "sha256": "8a876ff043d1700ab2ee4e2271ae31c8b8d888b3f5d1f7e8ed0ad49d7fe70c5c"
+    },
+    "LiberationSansWeb.css": {
+      "bytes": 1854,
+      "sha256": "678a07ba9071aa4af8eda3cd685cbcd6022cf9d81b9602d1328f27f89d34c905"
+    },
+    "LiberationSerifWeb-Bold.latin-ext.woff2": {
+      "bytes": 32232,
+      "sha256": "3c03604d5cdf4b2b0c2d222d7008539a61bfc21078cb8f979af28cc5f6363ea0"
+    },
+    "LiberationSerifWeb-Bold.latin.woff2": {
+      "bytes": 20236,
+      "sha256": "8541a59b855c24d807f22883c060ffb8dbb536c69b021210fed97430bada0800"
+    },
+    "LiberationSerifWeb-BoldItalic.latin-ext.woff2": {
+      "bytes": 31548,
+      "sha256": "6855a57507b3f1984faf9481b247a5783db8e249e560a6e383fac8d2db49a9b5"
+    },
+    "LiberationSerifWeb-BoldItalic.latin.woff2": {
+      "bytes": 20768,
+      "sha256": "1ec771a27a2d8ce3eec594d709ed0da315e1cf7bfced231ac3cdfd30b6cb3f63"
+    },
+    "LiberationSerifWeb-Italic.latin-ext.woff2": {
+      "bytes": 32180,
+      "sha256": "83cdc29ddd3af22ac21359195418a1cf0dee5f148158c3f8f888a091e38c3661"
+    },
+    "LiberationSerifWeb-Italic.latin.woff2": {
+      "bytes": 21624,
+      "sha256": "57ad9c7a19bf3e5a815618f026b808c0b78e301b58cf1140d08a8cc71cb43a0f"
+    },
+    "LiberationSerifWeb-Regular.latin-ext.woff2": {
+      "bytes": 33912,
+      "sha256": "fdbc2bd6e94ff87f12939b3bad03cdcf6dce9d4dd11074845e6d51c3ac5e7ff8"
+    },
+    "LiberationSerifWeb-Regular.latin.woff2": {
+      "bytes": 22600,
+      "sha256": "eda8584bbe995c7478c15d76235243a2f5ed6979b98af2b856e9628d70e70321"
+    },
+    "LiberationSerifWeb.css": {
+      "bytes": 1870,
+      "sha256": "f5d950901bfa4767327822daea98bb8891c0a2f51020117abbebbbe46efedf89"
+    }
+  }
+}

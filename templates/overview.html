@@ -1,0 +1,133 @@
+<!doctype html>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
+<html lang="{{language}}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="{{page.description}}"><title>{{page.title}}</title>{{alternateLinks}}
+<link rel="icon" href="assets/evolution-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
+</head>
+<body class="ao-overview"><a class="ao-skip" href="#main">{{nav.skip}}</a><header class="ao-header" data-theme="dark">
+  <div class="ao-wrap ao-header-inner">
+    <a class="ao-brand" href="{{editionUrl}}" aria-label="{{nav.home}}">
+      {{brandIcon}}
+      <strong class="ao-brand-name">{{brand.prefix}}<wbr>{{brand.suffix}}</strong>
+    </a>
+    <div class="ao-header-tools">
+      <details class="ao-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">{{nav.language}} · </span>{{languageName}}<span class="ao-chevron" aria-hidden="true"></span></summary>
+        <nav class="ao-language-options" aria-label="{{nav.language}}">{{languageLinks}}</nav>
+      </details>
+      <button type="button" class="mo-btn ao-theme-toggle" aria-label="{{nav.theme}}" title="{{nav.theme}}" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ao-hero-band" data-theme="dark" aria-labelledby="lab04-title">
+  <div class="ao-wrap ao-hero">
+    <div class="ao-hero-copy">
+      <p class="ao-eye">{{hero.label}}</p>
+      <h1 id="lab04-title">{{hero.heading}}<br><em>{{hero.emphasis}}</em></h1>
+      <p class="ao-lead">{{hero.lead}}</p>
+      <p class="ao-hero-intro">{{hero.intro}}</p>
+      <div class="ao-actions"><a class="ao-action primary" href="#unterlabore">{{hero.labs}} <span aria-hidden="true">↓</span></a><a class="ao-action" href="01_populationen.html" hreflang="de">{{hero.firstLab}} <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ao-hero-graphic">
+      <div class="ao-figure-label"><span>{{hero.figure}}</span><span aria-hidden="true">+</span></div>
+<svg viewBox="0 0 570 390" aria-hidden="true" fill="none">
+
+<defs><pattern id="hero-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#9ebbb5" stroke-opacity=".10" fill="none"/></pattern></defs>
+<rect width="570" height="390" fill="url(#hero-grid)"/>
+<path d="M284 341V262L180 192 121 104M180 192L248 116M284 262l116-81 67-89M400 181L334 99" stroke="#8bd8c5" stroke-width="6" stroke-linecap="round"/>
+
+<g fill="#1c5559" stroke="#a0dfd0" stroke-width="4"><circle cx="284" cy="341" r="18"/><circle cx="284" cy="262" r="13"/><circle cx="180" cy="192" r="13"/><circle cx="400" cy="181" r="13"/><circle cx="121" cy="104" r="17"/><circle cx="248" cy="116" r="17"/><circle cx="467" cy="92" r="17"/><circle cx="334" cy="99" r="17"/></g>
+<g fill="#e5b58c"><circle cx="121" cy="104" r="7"/><circle cx="248" cy="116" r="7"/><circle cx="467" cy="92" r="7"/><circle cx="334" cy="99" r="7"/></g>
+<g fill="#a9cec6" font-family="monospace" font-size="11"><text x="282" y="374" text-anchor="middle">{{hero.artAncestry}}</text></g>
+<path d="M26 40V26h14M530 26h14v14M26 350v14h14M530 364h14v-14" stroke="#8bb8ad" opacity=".6"/></svg>
+      <figcaption>{{hero.caption}}<br>{{hero.captionDetail}}</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ao-section alt" id="unterlabore" aria-labelledby="labs-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{catalog.label}}</p><h2 id="labs-title">{{catalog.title}}<span class="ao-period">.</span></h2></div><p>{{catalog.intro}}</p></div>
+    <div class="ao-catalog-bar"><span>{{catalog.count}}</span><a href="#grundlagen">{{catalog.context}} <span aria-hidden="true">↓</span></a></div>
+    {{languageNotice}}
+    <div class="ao-card-grid">
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 01</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M30 77L66 47 101 84 133 36 170 52 209 24 239 37" stroke="currentColor" stroke-width="4" fill="none"/><path d="M30 97h209M30 18v79" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="66" cy="47" r="4"/><circle cx="133" cy="36" r="4"/><circle cx="209" cy="24" r="4"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{population.category}}</p><h3>{{population.title}}</h3><p>{{population.description}}</p></div>
+  <div class="ao-card-foot"><a href="01_populationen.html" hreflang="de" aria-label="{{population.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/01_populationen.html" aria-label="{{population.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 02</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M25 57q38-15 67 0t55 0" stroke="currentColor" stroke-width="4" fill="none"/><path d="M160 56q41-17 75 0" stroke="currentColor" stroke-width="4" fill="none"/><path d="M100 56h55m-12-9 12 9-12 9" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="62" cy="57" r="26" stroke="currentColor" stroke-width="2"/><circle cx="201" cy="57" r="26" stroke="currentColor" stroke-width="2"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{geneFlow.category}}</p><h3>{{geneFlow.title}}</h3><p>{{geneFlow.description}}</p></div>
+  <div class="ao-card-foot"><a href="02_artbildung.html" hreflang="de" aria-label="{{geneFlow.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/02_artbildung.html" aria-label="{{geneFlow.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 03</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M129 94V57M129 57L70 24M129 57L196 24M70 24H44M70 24H89M196 24h-22m22 0h23" stroke="currentColor" stroke-width="4" fill="none"/><g fill="currentColor"><circle cx="44" cy="24" r="7"/><circle cx="89" cy="24" r="7"/><circle cx="174" cy="24" r="7"/><circle cx="219" cy="24" r="7"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{phylogeny.category}}</p><h3>{{phylogeny.title}}</h3><p>{{phylogeny.description}}</p></div>
+  <div class="ao-card-foot"><a href="03_stammbaeume.html" hreflang="de" aria-label="{{phylogeny.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/03_stammbaeume.html" aria-label="{{phylogeny.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 04</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 124" aria-hidden="true" fill="none"><path d="M56 86L117 38 203 21M117 38l90 69" stroke="currentColor" stroke-width="4" fill="none"/><path d="M203 21Q243 63 207 107" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5" fill="none"/><g fill="currentColor"><circle cx="56" cy="86" r="10"/><circle cx="117" cy="38" r="7"/><circle cx="203" cy="21" r="10"/><circle cx="207" cy="107" r="10"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{luca.category}}</p><h3>{{luca.title}}</h3><p>{{luca.description}}</p></div>
+  <div class="ao-card-foot"><a href="04_baum_des_lebens.html" hreflang="de" aria-label="{{luca.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/04_baum_des_lebens.html" aria-label="{{luca.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 05</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><path d="M27 85H236" stroke="currentColor" stroke-width="2"/><path d="M63 20v66m57-44v44m58-22v22m34-7v7" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><circle cx="63" cy="20" r="9"/><circle cx="120" cy="42" r="9"/><circle cx="178" cy="64" r="9"/><circle cx="212" cy="79" r="8"/></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{transitions.category}}</p><h3>{{transitions.title}}</h3><p>{{transitions.description}}</p></div>
+  <div class="ao-card-foot"><a href="05_uebergaenge.html" hreflang="de" aria-label="{{transitions.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/05_uebergaenge.html" aria-label="{{transitions.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 06</span><span class="ao-tag">{{card.status}}</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 116" aria-hidden="true" fill="none"><rect x="32" y="21" width="196" height="77" fill="none" stroke="currentColor" stroke-width="2"/><path d="M48 38h94M48 55h115M48 73h74" stroke="currentColor" stroke-width="3"/><circle cx="199" cy="70" r="16" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><path d="M191 70l6 6 11-13" stroke="currentColor" stroke-width="3" fill="none"/></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">{{evidence.category}}</p><h3>{{evidence.title}}</h3><p>{{evidence.description}}</p></div>
+  <div class="ao-card-foot"><a href="06_evidenz.html" hreflang="de" aria-label="{{evidence.openLabel}}">{{actions.open}} <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-evolution/blob/main/06_evidenz.html" aria-label="{{evidence.sourceLabel}}">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="ao-section ao-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{context.label}}</p><h2 id="context-title">{{context.title}}<span class="ao-period">?</span></h2></div><p>{{context.intro}}</p></div>
+    <div class="ao-plain-grid">
+      <div class="ao-plain"><span class="ao-eye">{{context.mechanismLabel}}</span><h3>{{context.mechanismTitle}}</h3><p>{{context.mechanismText}}</p></div>
+      <div class="ao-plain"><span class="ao-eye">{{context.ancestryLabel}}</span><h3>{{context.ancestryTitle}}</h3><p>{{context.ancestryText}}</p></div>
+      <div class="ao-plain"><span class="ao-eye">{{context.evidenceLabel}}</span><h3>{{context.evidenceTitle}}</h3><p>{{context.evidenceText}}</p></div>
+    </div>
+    <p class="ao-model-note"><strong>{{context.limitsTitle}}</strong> {{context.limitsText}}</p>
+    <p class="ao-scientific">{{context.sourceLabel}} <a href="https://evolution.berkeley.edu/evolution-101/">UC Berkeley · Evolution 101</a> · <a href="https://www.nhm.ac.uk/discover/convergent-evolution.html">{{context.convergenceSource}}</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11071111/">Major Biological Innovations (2024)</a>. {{context.sourceDetail}}</p>
+  </div>
+</section>
+<section class="ao-section" aria-labelledby="more-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">{{more.label}}</p><h2 id="more-title">{{more.title}}<span class="ao-period">.</span></h2></div><p>{{more.intro}}</p></div>
+    <div class="ao-related">
+      <a href="{{more.abiogenesisUrl}}" hreflang="{{language}}"><span class="ao-eye">{{more.abiogenesisLabel}}</span><strong>{{more.abiogenesisTitle}}</strong><span>{{more.abiogenesisText}}</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="{{more.molecularUrl}}" hreflang="{{language}}"><span class="ao-eye">{{more.molecularLabel}}</span><strong>{{more.molecularTitle}}</strong><span>{{more.molecularText}}</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="{{more.humanUrl}}" hreflang="{{language}}"><span class="ao-eye">{{more.humanLabel}}</span><strong>{{more.humanTitle}}</strong><span>{{more.humanText}}</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main><footer class="ao-footer" data-theme="dark">
+  <div class="ao-wrap ao-footer-inner">
+    <p class="ao-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ao-footer-links" aria-label="{{footer.label}}">
+      <a href="{{portalUrl}}">{{footer.portal}} <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-evolution">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
